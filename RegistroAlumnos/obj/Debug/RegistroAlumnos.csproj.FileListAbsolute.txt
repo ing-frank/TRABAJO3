@@ -1,0 +1,10 @@
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\bin\Debug\RegistroAlumnos.exe.config
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\bin\Debug\RegistroAlumnos.exe
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\bin\Debug\RegistroAlumnos.pdb
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.csproj.AssemblyReference.cache
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.Form1.resources
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.Properties.Resources.resources
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.csproj.GenerateResource.cache
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.csproj.CoreCompileInputs.cache
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.exe
+C:\Users\USERPC\OneDrive\Desktop\3\RegistroAlumnos\obj\Debug\RegistroAlumnos.pdb
